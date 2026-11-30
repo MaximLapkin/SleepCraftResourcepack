@@ -1169,6 +1169,13 @@
       "name": "Дьявольские плод",
       "item": "тотем бесмертия, яблоко ",
       "feature": "вкусные"
+    },
+    {
+      "category": "Мечи",
+      "icon": "images/clinkiBogomols.png",
+      "name": "Клинки богомола",
+      "item": "любой меч",
+      "feature": ""
     }
   ],
   "links": [
