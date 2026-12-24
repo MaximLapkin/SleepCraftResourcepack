@@ -1179,7 +1179,7 @@
     },
     {
       "category": "Копья",
-      "icon": "gradusnic",
+      "icon": "gradusnic.png",
       "name": "Градусник",
       "item": "Любое копьё",
       "feature": "для измерение воды в хабе саша"
