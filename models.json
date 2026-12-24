@@ -1186,28 +1186,28 @@
     },
     {
       "category": "Кирки",
-      "icon": "odin.png",
+      "icon": "images/odin.png",
       "name": "Кирка",
       "item": "любая кирка",
       "feature": ""
     },
     {
       "category": "Кирки",
-      "icon": "dwa.png",
+      "icon": "images/dwa.png",
       "name": "Молоток",
       "item": "Любая кирка",
       "feature": ""
     },
     {
       "category": "Кирки",
-      "icon": "tri.png",
+      "icon": "images/tri.png",
       "name": "Изумрудная кирка",
       "item": "Любая кирка",
       "feature": ""
     },
     {
       "category": "Кирки",
-      "icon": "che.png",
+      "icon": "images/che.png",
       "name": "Ледокол",
       "item": "Любая кирка",
       "feature": ""
